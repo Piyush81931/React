@@ -4,6 +4,8 @@ import { useState } from '../../node_modules/react'
 
 const Body = () => {
   const [filterdList, setFilterdList] = useState(restList)
+  const arr = useState(restList)
+  console.log(arr)
   const filterData = () => {
     setFilterdList(filterdList.filter(list => list.rating > 4))
   }
